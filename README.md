@@ -10,12 +10,9 @@
 
 *DURATION*: 1 MONTH
 
-*TA manager*:DR.ANURAG SHRIVASTAVA
+*TA MANAGER*:DR.ANURAG SHRIVASTAVA
 
 *DESCRIPTION*
-
-Here is your **350-word description** for the chatbot project 👇
-
 
 The Chatbot for Customer Service is an AI-based project designed to simulate human conversation and provide automated responses to user queries. The main objective of this project is to assist customers by answering common questions related to services such as orders, payments, refunds, and delivery. This chatbot helps in reducing human effort and provides quick responses, improving user experience.
 
